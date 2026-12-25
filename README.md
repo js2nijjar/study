@@ -238,3 +238,43 @@ Strengthening knowledge in quantitative finance through theory and implementatio
 <img width="1700" height="2338" alt="Scan_20260914 (2)" src="https://github.com/user-attachments/assets/f3116bce-f16e-4df6-8606-07bcb516c56b" />
 
 <img width="1700" height="2338" alt="Scan_20260914 (3)" src="https://github.com/user-attachments/assets/b84e4380-f591-46ee-a62e-e28425eeb6ed" />
+
+<img width="1700" height="2338" alt="Scan_20261225" src="https://github.com/user-attachments/assets/a70bf2f4-446c-4e41-8f0a-dbbb0e1dc754" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (2)" src="https://github.com/user-attachments/assets/84451142-42c2-4779-9af4-8f5faa013731" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (3)" src="https://github.com/user-attachments/assets/e38d795a-e07c-4484-a8b0-a296aea216a7" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (4)" src="https://github.com/user-attachments/assets/ad78a2fe-c1d4-471f-bfe0-e5ecbce5a73f" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (5)" src="https://github.com/user-attachments/assets/14c9fbca-2402-4fc9-9a18-3883a5b323bb" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (6)" src="https://github.com/user-attachments/assets/4ea9135e-7480-4a51-bb2f-6235a3c4a568" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (7)" src="https://github.com/user-attachments/assets/023c1b75-fc8b-49ce-8808-5ca3768eaae0" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (8)" src="https://github.com/user-attachments/assets/45999bec-3121-410a-9d7c-d07de5c3e809" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (9)" src="https://github.com/user-attachments/assets/46efdfe1-0b9a-41ff-8258-9eb1a85adc56" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (10)" src="https://github.com/user-attachments/assets/b9072fb1-1f8e-4440-be74-9b5490f50bed" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (11)" src="https://github.com/user-attachments/assets/06b62474-aa91-42a6-a089-0a9469501ebb" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (12)" src="https://github.com/user-attachments/assets/97d4c545-30c8-4017-8cad-e2ae6dade4f2" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (13)" src="https://github.com/user-attachments/assets/e32c5267-5c19-40ac-88a1-475957dbc443" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (14)" src="https://github.com/user-attachments/assets/174ef0f1-4e27-4dd1-9466-fe2213702202" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (15)" src="https://github.com/user-attachments/assets/41a2057e-69ef-4868-b131-433420549c2d" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (16)" src="https://github.com/user-attachments/assets/33d9f14f-88a0-427f-a080-274a8bac25fd" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (17)" src="https://github.com/user-attachments/assets/18cd0532-d86f-45c0-b774-78815a678a94" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (18)" src="https://github.com/user-attachments/assets/d193096f-5fad-436e-b877-fd0b45e609d2" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (19)" src="https://github.com/user-attachments/assets/5a46957e-718b-42b3-99ef-03169eb472a0" />
+
+<img width="1700" height="2338" alt="Scan_20261225 (20)" src="https://github.com/user-attachments/assets/05779348-a6e4-4522-801b-b38556334e0f" />
